@@ -195,9 +195,9 @@ Vue.use(MUI)
 // xxxx.vue
 () => {
     this.$mconfirm({
-      title: '完善访客信息失败',
-      tips: '该访客与外部联系人相似度过高，请选择以下方式继续完善',
-      btnNames: ['添加为现有联系人', '新建联系人', '下次完善']
+      title: '标题',
+      tips: '提示信息',
+      btnNames: ['按钮1', '按钮2', '按钮3']
      })
        .then(res => {})
        .catch()
